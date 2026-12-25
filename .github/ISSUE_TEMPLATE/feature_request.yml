@@ -1,0 +1,15 @@
+name: Feature Request
+description: Suggest an improvement or new capability for ADN Browser
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Description
+      placeholder: Describe what you would like ADN Browser to do and why it helps.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Context (optional)
