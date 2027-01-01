@@ -2,6 +2,17 @@
 
 All notable changes to **ADN Browser (A Different Net)** follow Ray's `MAJOR.MINOR` versioning standard.
 
+## 1.1 — Live Backdrops, Page Translate & Polish (Rubolts Studios)
+
+### Fixed
+- **Blank/Black Screen Behind Menus & Popups:** Added live in-memory WebView2 `CapturePreview` JPEG backdrop snapshots so webpages remain crisply visible behind the Overflow Menu, Extensions menu, Shield popup, Profile menu, Translate popover, Command Palette, and password/permission prompts.
+- **Extensions Toolbar Popup Z-Order:** Moved `extMenuOpen` into global state so the Extensions popover renders cleanly above active websites.
+- **Shield Popup Positioning:** Replaced hardcoded margin offset with responsive fixed anchoring under the toolbar Shield icon.
+
+### Added
+- **Opera GX-Style Page Translate:** Built-in in-place webpage translation (`Languages` button in the address bar + Overflow Menu) supporting 14 languages with instant **Show Original** restore, live translation counts, and full translated view fallback.
+- **Per-Tab Zoom Controls & Shortcuts:** Inline `- 100% +` zoom bar inside Overflow Menu, `Ctrl+=` / `Ctrl+-` / `Ctrl+0`, **Copy Page Link**, and `Escape` to dismiss all open popovers.
+
 ## 1.0 — Public Release (Rubolts Studios)
 
 ### Added
